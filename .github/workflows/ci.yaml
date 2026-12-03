@@ -44,7 +44,7 @@ jobs:
           - python-version: 3.11
             airflow-version: '2.5.3'
 
-    runs-on: ubuntu-latest
+    runs-on: blacksmith-4vcpu-ubuntu-2404
     steps:
       - name: Harden Runner
         uses: step-security/harden-runner@v2.6.1
@@ -126,7 +126,7 @@ jobs:
 
   coverage:
     name: Combine and check coverage
-    runs-on: ubuntu-latest
+    runs-on: blacksmith-4vcpu-ubuntu-2404
     needs: test
 
     steps:

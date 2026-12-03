@@ -7,7 +7,7 @@ on:
 
 jobs:
   gh_tagged_release:
-    runs-on: ubuntu-latest
+    runs-on: blacksmith-4vcpu-ubuntu-2404
     steps:
       - name: Wait for Tests to succeed
         uses: fountainhead/action-wait-for-check@v1.0.0
